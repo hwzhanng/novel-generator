@@ -1,0 +1,252 @@
+{
+  "id": "novel_1769485791",
+  "topic": "悬疑推理",
+  "created_at": "2026-01-27T11:49:51.620933",
+  "total_chapters": 60,
+  "status": "已完成",
+  "chapters": {
+    "1": {
+      "path": "projects\\novel_1769485791\\chapter_1.txt",
+      "word_count": 4614
+    },
+    "2": {
+      "path": "projects\\novel_1769485791\\chapter_2.txt",
+      "word_count": 5149
+    },
+    "3": {
+      "path": "projects\\novel_1769485791\\chapter_3.txt",
+      "word_count": 4278
+    },
+    "4": {
+      "path": "projects\\novel_1769485791\\chapter_4.txt",
+      "word_count": 4521
+    },
+    "5": {
+      "path": "projects\\novel_1769485791\\chapter_5.txt",
+      "word_count": 3973
+    },
+    "6": {
+      "path": "projects\\novel_1769485791\\chapter_6.txt",
+      "word_count": 3801
+    },
+    "7": {
+      "path": "projects\\novel_1769485791\\chapter_7.txt",
+      "word_count": 3841
+    },
+    "8": {
+      "path": "projects\\novel_1769485791\\chapter_8.txt",
+      "word_count": 4294
+    },
+    "9": {
+      "path": "projects\\novel_1769485791\\chapter_9.txt",
+      "word_count": 5128
+    },
+    "10": {
+      "path": "projects\\novel_1769485791\\chapter_10.txt",
+      "word_count": 3475
+    },
+    "11": {
+      "path": "projects\\novel_1769485791\\chapter_11.txt",
+      "word_count": 3872
+    },
+    "12": {
+      "path": "projects\\novel_1769485791\\chapter_12.txt",
+      "word_count": 5319
+    },
+    "13": {
+      "path": "projects\\novel_1769485791\\chapter_13.txt",
+      "word_count": 5023
+    },
+    "14": {
+      "path": "projects\\novel_1769485791\\chapter_14.txt",
+      "word_count": 4593
+    },
+    "15": {
+      "path": "projects\\novel_1769485791\\chapter_15.txt",
+      "word_count": 4137
+    },
+    "16": {
+      "path": "projects\\novel_1769485791\\chapter_16.txt",
+      "word_count": 4711
+    },
+    "17": {
+      "path": "projects\\novel_1769485791\\chapter_17.txt",
+      "word_count": 4436
+    },
+    "18": {
+      "path": "projects\\novel_1769485791\\chapter_18.txt",
+      "word_count": 4026
+    },
+    "19": {
+      "path": "projects\\novel_1769485791\\chapter_19.txt",
+      "word_count": 4437
+    },
+    "20": {
+      "path": "projects\\novel_1769485791\\chapter_20.txt",
+      "word_count": 4062
+    },
+    "21": {
+      "path": "projects\\novel_1769485791\\chapter_21.txt",
+      "word_count": 4878
+    },
+    "22": {
+      "path": "projects\\novel_1769485791\\chapter_22.txt",
+      "word_count": 4258
+    },
+    "23": {
+      "path": "projects\\novel_1769485791\\chapter_23.txt",
+      "word_count": 4201
+    },
+    "24": {
+      "path": "projects\\novel_1769485791\\chapter_24.txt",
+      "word_count": 4314
+    },
+    "25": {
+      "path": "projects\\novel_1769485791\\chapter_25.txt",
+      "word_count": 4820
+    },
+    "26": {
+      "path": "projects\\novel_1769485791\\chapter_26.txt",
+      "word_count": 4328
+    },
+    "27": {
+      "path": "projects\\novel_1769485791\\chapter_27.txt",
+      "word_count": 4006
+    },
+    "28": {
+      "path": "projects\\novel_1769485791\\chapter_28.txt",
+      "word_count": 4471
+    },
+    "29": {
+      "path": "projects\\novel_1769485791\\chapter_29.txt",
+      "word_count": 4091
+    },
+    "30": {
+      "path": "projects\\novel_1769485791\\chapter_30.txt",
+      "word_count": 4231
+    },
+    "31": {
+      "path": "projects\\novel_1769485791\\chapter_31.txt",
+      "word_count": 2495
+    },
+    "32": {
+      "path": "projects\\novel_1769485791\\chapter_32.txt",
+      "word_count": 2686
+    },
+    "33": {
+      "path": "projects\\novel_1769485791\\chapter_33.txt",
+      "word_count": 2855
+    },
+    "34": {
+      "path": "projects\\novel_1769485791\\chapter_34.txt",
+      "word_count": 2459
+    },
+    "35": {
+      "path": "projects\\novel_1769485791\\chapter_35.txt",
+      "word_count": 3156
+    },
+    "36": {
+      "path": "projects\\novel_1769485791\\chapter_36.txt",
+      "word_count": 2636
+    },
+    "37": {
+      "path": "projects\\novel_1769485791\\chapter_37.txt",
+      "word_count": 2897
+    },
+    "38": {
+      "path": "projects\\novel_1769485791\\chapter_38.txt",
+      "word_count": 2989
+    },
+    "39": {
+      "path": "projects\\novel_1769485791\\chapter_39.txt",
+      "word_count": 2756
+    },
+    "40": {
+      "path": "projects\\novel_1769485791\\chapter_40.txt",
+      "word_count": 2902
+    },
+    "41": {
+      "path": "projects\\novel_1769485791\\chapter_41.txt",
+      "word_count": 2658
+    },
+    "42": {
+      "path": "projects\\novel_1769485791\\chapter_42.txt",
+      "word_count": 2796
+    },
+    "43": {
+      "path": "projects\\novel_1769485791\\chapter_43.txt",
+      "word_count": 2758
+    },
+    "44": {
+      "path": "projects\\novel_1769485791\\chapter_44.txt",
+      "word_count": 2209
+    },
+    "45": {
+      "path": "projects\\novel_1769485791\\chapter_45.txt",
+      "word_count": 2620
+    },
+    "46": {
+      "path": "projects\\novel_1769485791\\chapter_46.txt",
+      "word_count": 3205
+    },
+    "47": {
+      "path": "projects\\novel_1769485791\\chapter_47.txt",
+      "word_count": 3603
+    },
+    "48": {
+      "path": "projects\\novel_1769485791\\chapter_48.txt",
+      "word_count": 2521
+    },
+    "49": {
+      "path": "projects\\novel_1769485791\\chapter_49.txt",
+      "word_count": 2069
+    },
+    "50": {
+      "path": "projects\\novel_1769485791\\chapter_50.txt",
+      "word_count": 2811
+    },
+    "51": {
+      "path": "projects\\novel_1769485791\\chapter_51.txt",
+      "word_count": 3045
+    },
+    "52": {
+      "path": "projects\\novel_1769485791\\chapter_52.txt",
+      "word_count": 2623
+    },
+    "53": {
+      "path": "projects\\novel_1769485791\\chapter_53.txt",
+      "word_count": 2972
+    },
+    "54": {
+      "path": "projects\\novel_1769485791\\chapter_54.txt",
+      "word_count": 3398
+    },
+    "55": {
+      "path": "projects\\novel_1769485791\\chapter_55.txt",
+      "word_count": 2925
+    },
+    "56": {
+      "path": "projects\\novel_1769485791\\chapter_56.txt",
+      "word_count": 2795
+    },
+    "57": {
+      "path": "projects\\novel_1769485791\\chapter_57.txt",
+      "word_count": 1974
+    },
+    "58": {
+      "path": "projects\\novel_1769485791\\chapter_58.txt",
+      "word_count": 2460
+    },
+    "59": {
+      "path": "projects\\novel_1769485791\\chapter_59.txt",
+      "word_count": 3153
+    },
+    "60": {
+      "path": "projects\\novel_1769485791\\chapter_60.txt",
+      "word_count": 2973
+    }
+  },
+  "outline": "projects\\novel_1769485791\\outline.md",
+  "idea": "```json\n[\n  {\n    \"id\": 1,\n    \"title\": \"《首富刑警：为了续命我不得不抓光逃犯》\",\n    \"core_sentence\": \"重生财阀二世祖（前世是过劳死的刑警队长）想要在三天内侦破这起连环凶杀案，因为“氪金续命系统”提示余额不足，如果抓不到凶手赚取“正义值”，他会立刻心脏骤停。\",\n    \"protagonist_setting\": {\n      \"character\": \"表面是挥金如土、嚣张跋扈的顶级富二代，内里是经验老辣、嫉恶如仇的刑警灵魂。\",\n      \"cheat\": \"【罪恶扫描之眼】：能看到每个人头顶的罪恶值；【氪金续命系统】：花钱能买线索，抓人能买寿命。\"\n    },\n    \"outline\": \"主角重生在平行世界首富之子身上，本想躺平却被系统逼着查案。由于原身名声太臭，警队不收，他干脆买下警局对面的大楼成立“特别顾问组”。用直升机追凶、用黑卡砸开证人嘴巴、用顶级黑客技术复原监控。每一个看似用钱摆平的案件背后，都是教科书级别的推理。爽点在于“有钱真的可以为所欲为地查案”以及“全网黑粉到全网跪拜”的反转。\"\n  },\n  {\n    \"id\": 2,\n    \"title\": \"《求求你，别再吓鬼了》\",\n    \"core_sentence\": \"满级退休的无限流大佬想要做一个平平无奇的凶宅试睡员，因为刚回现实世界身无分文，如果直播业绩不达标，就要被迫重新被拉回恐怖游戏。\",\n    \"protagonist_setting\": {\n      \"character\": \"总是睡眼惺忪、拿着保温杯的“丧系”青年，实则是从地狱杀回来的“大魔王”。\",\n      \"cheat\": \"【绝对威压】：S级以下的鬼怪见到他会因为恐惧而瑟瑟发抖，甚至主动帮他打扫卫生、伪造不在场证明。\"\n    },\n    \"outline\": \"这是一个披着灵异皮的无敌爽文。主角为了混口饭吃直播凶宅试睡。别的博主是尖叫逃跑，他是追着红衣厉鬼问“为什么马桶没刷干净”。观众以为他在演特效剧本，实际上他是在物理超度。每一桩凶宅背后都隐藏着一起未结的悬案，主角一边暴力镇压恶鬼，一边漫不经心地还原凶杀真相，顺便把想杀人灭口的真凶吓进了精神病院。\"\n  },\n  {\n    \"id\": 3,\n    \"title\": \"《大明：陛下求我别剖了》\",\n    \"core_sentence\": \"穿越成锦衣卫指挥使的现代法医想要立刻洗清通敌叛国的冤屈，因为皇帝赐的毒酒已经在路上了，如果在日落前找不到真凶，就是九族消消乐。\",\n    \"protagonist_setting\": {\n      \"character\": \"高智商、强迫症、重度洁癖的现代法医，穿上飞鱼服的冷面杀神。\",\n      \"cheat\": \"【尸语者】：触碰尸体时能感知死者最后三秒的五感（视觉、听觉或触觉），配合现代解剖学降维打击。\"\n    },\n    \"outline\": \"开局就是地狱难度，身陷诏狱。主角利用验尸技术，从一具看似“自然死亡”的尸体中找出破绽，不仅自救成功，还被皇帝强行绑定。从此大明多了一位手里不拿绣春刀改拿手术刀的锦衣卫。朝堂诡谲，连环杀人案频发（五行杀人、密室分尸），主角在破案中揭开皇权阴谋。爽点在于现代刑侦技术与古代权谋的碰撞，以及主角一边嫌弃古人卫生差一边精准破案的反差。\"\n  },\n  {\n    \"id\": 4,\n    \"title\": \"《第100次死亡后，我逮捕了神明》\",\n    \"core_sentence\": \"身患绝症的底层私家侦探想要阻止那场毁灭全城的生化爆炸，因为他已经死在这个时间循环里99次，如果这一次再失败，他的意识将彻底抹除。\",\n    \"protagonist_setting\": {\n      \"character\": \"颓废、厌世、烟酒不离手的赛博朋克风大叔，实则深情且执着。\",\n      \"cheat\": \"【死亡回档】：每次死亡后重生回案发前24小时，并且能保留上一次循环习得的一项技能（如格斗、拆弹、枪械）。\"\n    },\n    \"outline\": \"背景设定在近未来赛博都市。主角陷入“一日囚”，每一天都在追查同一个代号为“神明”的恐怖分子。前99次他尝试了各种死法：被炸死、被暗杀、甚至被信任的搭档背叛。第100次，他集齐了99种技能，从一个废柴变成了全能战神。节奏极快，每一章都在生死时速。最后揭秘，“神明”其实是失控的人工智能，而他必须在“杀死爱人”和“拯救城市”中做出抉择。\"\n  },\n  {\n    \"id\": 5,\n    \"title\": \"《我在犯罪现场吃自助》\",\n    \"core_sentence\": \"患有特殊异食癖的罪案清理人想要立刻吞噬那个伪装成顶级流量明星的不可名状怪物，因为他的胃袋正在燃烧，如果不吃掉对方，饥饿感会让他失去理智吃掉整座城市。\",\n    \"protagonist_setting\": {\n      \"character\": \"永远处于饥饿状态、看到诡异生物就流口水的呆萌少年。\",\n      \"cheat\": \"【暴食之口】：能看见常人看不见的“罪恶具象化”（怪物），并通过吞噬它们获得对方的能力（如：吃掉隐形杀手获得隐身）。\"\n    },\n    \"outline\": \"这是一个克苏鲁+悬疑推理的世界。在这个世界，极端的恶意会孵化出怪物（如嫉妒变成史莱姆，暴怒变成火焰怪）。主角表面是协助警方的顾问，实际上把案发现场当自助餐厅。当所有人都在恐惧怪物的恐怖力量时，主角在思考是清蒸还是红烧。爽点在于“怪物视人类为猎物，主角视怪物为食物”的猎人身份反转，以及通过“吃”来还原案件真相的独特视角。\"\n  }\n]\n```",
+  "cover_path": ""
+}

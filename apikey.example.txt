@@ -1,0 +1,4 @@
+# Copy this file to apikey.txt and put one Google AI Studio API key per line.
+# apikey.txt is ignored by Git.
+# GOOGLE_API_KEY can also be used as an environment variable.
+YOUR_GOOGLE_AI_STUDIO_API_KEY

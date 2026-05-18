@@ -1,0 +1,120 @@
+{
+  "id": "novel_1769505463",
+  "topic": "赘婿逆袭",
+  "created_at": "2026-01-27T17:17:43.510767",
+  "total_chapters": 70,
+  "status": "创作中",
+  "chapters": {
+    "1": {
+      "path": "projects\\novel_1769505463\\chapter_1.txt",
+      "word_count": 2616
+    },
+    "2": {
+      "path": "projects\\novel_1769505463\\chapter_2.txt",
+      "word_count": 3201
+    },
+    "3": {
+      "path": "projects\\novel_1769505463\\chapter_3.txt",
+      "word_count": 2718
+    },
+    "4": {
+      "path": "projects\\novel_1769505463\\chapter_4.txt",
+      "word_count": 2639
+    },
+    "5": {
+      "path": "projects\\novel_1769505463\\chapter_5.txt",
+      "word_count": 2953
+    },
+    "6": {
+      "path": "projects\\novel_1769505463\\chapter_6.txt",
+      "word_count": 2427
+    },
+    "7": {
+      "path": "projects\\novel_1769505463\\chapter_7.txt",
+      "word_count": 2725
+    },
+    "8": {
+      "path": "projects\\novel_1769505463\\chapter_8.txt",
+      "word_count": 2565
+    },
+    "9": {
+      "path": "projects\\novel_1769505463\\chapter_9.txt",
+      "word_count": 2863
+    },
+    "10": {
+      "path": "projects\\novel_1769505463\\chapter_10.txt",
+      "word_count": 2460
+    },
+    "11": {
+      "path": "projects\\novel_1769505463\\chapter_11.txt",
+      "word_count": 2637
+    },
+    "12": {
+      "path": "projects\\novel_1769505463\\chapter_12.txt",
+      "word_count": 2795
+    },
+    "13": {
+      "path": "projects\\novel_1769505463\\chapter_13.txt",
+      "word_count": 3243
+    },
+    "14": {
+      "path": "projects\\novel_1769505463\\chapter_14.txt",
+      "word_count": 2646
+    },
+    "15": {
+      "path": "projects\\novel_1769505463\\chapter_15.txt",
+      "word_count": 2957
+    },
+    "16": {
+      "path": "projects\\novel_1769505463\\chapter_16.txt",
+      "word_count": 2704
+    },
+    "17": {
+      "path": "projects\\novel_1769505463\\chapter_17.txt",
+      "word_count": 3197
+    },
+    "18": {
+      "path": "projects\\novel_1769505463\\chapter_18.txt",
+      "word_count": 2331
+    },
+    "19": {
+      "path": "projects\\novel_1769505463\\chapter_19.txt",
+      "word_count": 3096
+    },
+    "20": {
+      "path": "projects\\novel_1769505463\\chapter_20.txt",
+      "word_count": 3449
+    },
+    "21": {
+      "path": "projects\\novel_1769505463\\chapter_21.txt",
+      "word_count": 2760
+    },
+    "22": {
+      "path": "projects\\novel_1769505463\\chapter_22.txt",
+      "word_count": 2417
+    },
+    "23": {
+      "path": "projects\\novel_1769505463\\chapter_23.txt",
+      "word_count": 3102
+    },
+    "24": {
+      "path": "projects\\novel_1769505463\\chapter_24.txt",
+      "word_count": 2917
+    },
+    "25": {
+      "path": "projects\\novel_1769505463\\chapter_25.txt",
+      "word_count": 2797
+    },
+    "26": {
+      "path": "projects\\novel_1769505463\\chapter_26.txt",
+      "word_count": 2474
+    },
+    "27": {
+      "path": "projects\\novel_1769505463\\chapter_27.txt",
+      "word_count": 2979
+    }
+  },
+  "outline": "projects\\novel_1769505463\\outline.md",
+  "idea": "```json\n[\n  {\n    \"core_premise\": \"落魄赘婿叶辰想要夺回属于自己的千亿家产，因为重病垂危的爷爷刚发来遗产继承确认书，如果他在24小时内签不下妻子的离婚协议书，他将失去唯一的继承资格并面临仇家的全球追杀。\",\n    \"title\": \"《离婚即巅峰：开局继承千亿财团》\",\n    \"protagonist_setting\": \"外冷内热、深藏不露的商业奇才 + “因果律”神级投资系统（能看到任何项目的未来收益率）\",\n    \"brief_outline\": \"叶辰入赘苏家三年，受尽岳母羞辱，被全城笑话。爷爷病危，千亿帝国等他接手，但遗嘱规定他必须恢复单身。正逢苏家为了攀附新权贵逼他离婚，叶辰果断签字离场。从此，他不仅是翻云覆雨的财团执掌者，更在苏家陷入危机时，以债主身份强势回归，让曾经看不起他的人悔恨终生。\"\n  },\n  {\n    \"core_premise\": \"被当成血库的盲眼赘婿林荒想要重见光明并复仇，因为他体内的“至尊龙元”在受尽三年折磨后终于觉醒，如果今晚不能冲破苏家的囚禁，他的龙元将被强行抽离给未婚妻的情人。\",\n    \"title\": \"《龙王出狱：从挖骨还血开始无敌》\",\n    \"protagonist_setting\": \"杀伐果断、有仇必报的战神神医 + 吞噬进化系统（通过吸收珍稀矿石、草药甚至敌人的杀气提升修为）\",\n    \"brief_outline\": \"林荒本是顶级世家传人，被陷害入狱后入赘苏家，被挖眼取血当药引。在最绝望的换骨之夜，他觉醒了逆天传承。他当场挖出仇人之骨，一掌拍碎豪门门匾，重回战神之位。曾经欺他、辱他的人，都要在颤抖中迎接他的审判。他不仅要建立最强势力，更要让那虚伪的未婚妻跪在他脚下求饶。\"\n  },\n  {\n    \"core_premise\": \"卑微的家庭煮夫陈平安想要保住女儿的抚养权，因为前世杀害他全家的仇人即将提前出狱，如果他不能在三个月内通过“科技强国系统”建立起一个防卫帝国，他将再次眼睁睁看着女儿重蹈覆辙。\",\n    \"title\": \"《奶爸逆袭：我打造了全球禁区》\",\n    \"protagonist_setting\": \"温柔细腻的奶爸 + 跨时代黑科技百科全书（能瞬间解析并制造超越当前文明50年的装备）\",\n    \"brief_outline\": \"陈平安带着前世记忆重生回女儿失踪前夕。作为人人唾弃的吃软饭赘婿，他一边给女儿洗衣服做饭，一边在地下室搞核聚变。当岳父试图用钱羞辱他、当仇人带着杀手登门时，陈平安打了个响指，整座城市瞬间进入最高戒备，无人机群遮天蔽日。全世界这才发现，那个最没出息的赘婿，竟然是全球最危险的禁忌之王。\"\n  },\n  {\n    \"core_premise\": \"窝囊赘婿苏凡想要挽救病妻的性命，因为地府“赏善罚恶司”刚选中他为阳间代理人，如果他不能在10小时内通过惩治豪门恶霸积攒够1000功德点，他的妻子将被索命勾魂。\",\n    \"title\": \"《镇国冥婿：老婆，阎王不敢收你》\",\n    \"protagonist_setting\": \"自带阴鸷气质的暴力美学践行者 + 冥王之眼（能看穿生死、断人吉凶、夺人阳寿）\",\n    \"brief_outline\": \"苏凡入赘三载，为救病重妻子受尽凌辱。当他获得冥王传承后，白天是温顺的赘婿，晚上是执掌生死的神明。他开始疯狂收割那些为富不仁者的寿命，转换成妻子的生机。他一掌定生死，一笔改命数，在豪门权贵们因恐惧而颤抖时，他只是温柔地给妻子熬着一碗热粥。\"\n  },\n  {\n    \"core_premise\": \"外卖员赘婿张扬想要向世人证明自己不是废物，因为他刚激活了“吹牛成真系统”，只要有人对他吹牛或他被动装逼成功，就能获得对应奖励。如果今天他不能在岳母的寿宴上震惊全场，他将被强行抹除记忆并赶出家门。\",\n    \"title\": \"《万能赘婿：你们吹的牛我都实现了》\",\n    \"protagonist_setting\": \"有些腹黑、喜欢低调反杀的平凡青年 + 现实修改器（通过收集震惊值来实现各种不可思议的能力）\",\n    \"brief_outline\": \"张扬觉醒系统后，发现世界变了。当小舅子吹牛认识首富时，首富立刻打来电话向张扬请安；当岳母嘲笑他买不起劳斯莱斯时，百辆豪车瞬间堵满了路口。全家人都懵了，以为他在演戏。张扬就在这种“被动装逼”的节奏中，一路从外卖员横扫至全球之巅，成为了那个让全世界大佬都想排队吹牛的神秘存在。\"\n  }\n]\n```",
+  "cover_path": ""
+}

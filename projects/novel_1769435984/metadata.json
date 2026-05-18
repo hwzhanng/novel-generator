@@ -1,0 +1,253 @@
+{
+  "id": "novel_1769435984",
+  "topic": "末日来临，我在冰箱里屯了一冰箱蜜雪冰城",
+  "created_at": "2026-01-26T21:59:44.754457",
+  "total_chapters": 60,
+  "status": "已完成",
+  "chapters": {
+    "1": {
+      "path": "projects\\novel_1769435984\\chapter_1.txt",
+      "word_count": 3887
+    },
+    "2": {
+      "path": "projects\\novel_1769435984\\chapter_2.txt",
+      "word_count": 3942
+    },
+    "3": {
+      "path": "projects\\novel_1769435984\\chapter_3.txt",
+      "word_count": 4505
+    },
+    "4": {
+      "path": "projects\\novel_1769435984\\chapter_4.txt",
+      "word_count": 4800
+    },
+    "5": {
+      "path": "projects\\novel_1769435984\\chapter_5.txt",
+      "word_count": 4073
+    },
+    "6": {
+      "path": "projects\\novel_1769435984\\chapter_6.txt",
+      "word_count": 4444
+    },
+    "7": {
+      "path": "projects\\novel_1769435984\\chapter_7.txt",
+      "word_count": 4592
+    },
+    "9": {
+      "path": "projects\\novel_1769435984\\chapter_9.txt",
+      "word_count": 3843
+    },
+    "10": {
+      "path": "projects\\novel_1769435984\\chapter_10.txt",
+      "word_count": 4255
+    },
+    "11": {
+      "path": "projects\\novel_1769435984\\chapter_11.txt",
+      "word_count": 3903
+    },
+    "12": {
+      "path": "projects\\novel_1769435984\\chapter_12.txt",
+      "word_count": 3617
+    },
+    "14": {
+      "path": "projects\\novel_1769435984\\chapter_14.txt",
+      "word_count": 5232
+    },
+    "16": {
+      "path": "projects\\novel_1769435984\\chapter_16.txt",
+      "word_count": 4568
+    },
+    "17": {
+      "path": "projects\\novel_1769435984\\chapter_17.txt",
+      "word_count": 4296
+    },
+    "18": {
+      "path": "projects\\novel_1769435984\\chapter_18.txt",
+      "word_count": 4686
+    },
+    "19": {
+      "path": "projects\\novel_1769435984\\chapter_19.txt",
+      "word_count": 4333
+    },
+    "20": {
+      "path": "projects\\novel_1769435984\\chapter_20.txt",
+      "word_count": 3847
+    },
+    "21": {
+      "path": "projects\\novel_1769435984\\chapter_21.txt",
+      "word_count": 4481
+    },
+    "22": {
+      "path": "projects\\novel_1769435984\\chapter_22.txt",
+      "word_count": 4318
+    },
+    "23": {
+      "path": "projects\\novel_1769435984\\chapter_23.txt",
+      "word_count": 3813
+    },
+    "24": {
+      "path": "projects\\novel_1769435984\\chapter_24.txt",
+      "word_count": 4554
+    },
+    "25": {
+      "path": "projects\\novel_1769435984\\chapter_25.txt",
+      "word_count": 4135
+    },
+    "26": {
+      "path": "projects\\novel_1769435984\\chapter_26.txt",
+      "word_count": 4934
+    },
+    "27": {
+      "path": "projects\\novel_1769435984\\chapter_27.txt",
+      "word_count": 4609
+    },
+    "28": {
+      "path": "projects\\novel_1769435984\\chapter_28.txt",
+      "word_count": 4714
+    },
+    "29": {
+      "path": "projects\\novel_1769435984\\chapter_29.txt",
+      "word_count": 3941
+    },
+    "30": {
+      "path": "projects\\novel_1769435984\\chapter_30.txt",
+      "word_count": 4334
+    },
+    "31": {
+      "path": "projects\\novel_1769435984\\chapter_31.txt",
+      "word_count": 4165
+    },
+    "32": {
+      "path": "projects\\novel_1769435984\\chapter_32.txt",
+      "word_count": 3673
+    },
+    "33": {
+      "path": "projects\\novel_1769435984\\chapter_33.txt",
+      "word_count": 3510
+    },
+    "34": {
+      "path": "projects\\novel_1769435984\\chapter_34.txt",
+      "word_count": 3469
+    },
+    "35": {
+      "path": "projects\\novel_1769435984\\chapter_35.txt",
+      "word_count": 3490
+    },
+    "36": {
+      "path": "projects\\novel_1769435984\\chapter_36.txt",
+      "word_count": 3944
+    },
+    "37": {
+      "path": "projects\\novel_1769435984\\chapter_37.txt",
+      "word_count": 3813
+    },
+    "38": {
+      "path": "projects\\novel_1769435984\\chapter_38.txt",
+      "word_count": 3403
+    },
+    "39": {
+      "path": "projects\\novel_1769435984\\chapter_39.txt",
+      "word_count": 4089
+    },
+    "40": {
+      "path": "projects\\novel_1769435984\\chapter_40.txt",
+      "word_count": 3757
+    },
+    "41": {
+      "path": "projects\\novel_1769435984\\chapter_41.txt",
+      "word_count": 4318
+    },
+    "42": {
+      "path": "projects\\novel_1769435984\\chapter_42.txt",
+      "word_count": 4114
+    },
+    "43": {
+      "path": "projects\\novel_1769435984\\chapter_43.txt",
+      "word_count": 3076
+    },
+    "44": {
+      "path": "projects\\novel_1769435984\\chapter_44.txt",
+      "word_count": 4051
+    },
+    "45": {
+      "path": "projects\\novel_1769435984\\chapter_45.txt",
+      "word_count": 4680
+    },
+    "46": {
+      "path": "projects\\novel_1769435984\\chapter_46.txt",
+      "word_count": 4318
+    },
+    "47": {
+      "path": "projects\\novel_1769435984\\chapter_47.txt",
+      "word_count": 3443
+    },
+    "48": {
+      "path": "projects\\novel_1769435984\\chapter_48.txt",
+      "word_count": 4132
+    },
+    "49": {
+      "path": "projects\\novel_1769435984\\chapter_49.txt",
+      "word_count": 4972
+    },
+    "50": {
+      "path": "projects\\novel_1769435984\\chapter_50.txt",
+      "word_count": 4264
+    },
+    "51": {
+      "path": "projects\\novel_1769435984\\chapter_51.txt",
+      "word_count": 3611
+    },
+    "52": {
+      "path": "projects\\novel_1769435984\\chapter_52.txt",
+      "word_count": 4078
+    },
+    "53": {
+      "path": "projects\\novel_1769435984\\chapter_53.txt",
+      "word_count": 4340
+    },
+    "54": {
+      "path": "projects\\novel_1769435984\\chapter_54.txt",
+      "word_count": 4308
+    },
+    "55": {
+      "path": "projects\\novel_1769435984\\chapter_55.txt",
+      "word_count": 3959
+    },
+    "56": {
+      "path": "projects\\novel_1769435984\\chapter_56.txt",
+      "word_count": 4181
+    },
+    "57": {
+      "path": "projects\\novel_1769435984\\chapter_57.txt",
+      "word_count": 3894
+    },
+    "59": {
+      "path": "projects\\novel_1769435984\\chapter_59.txt",
+      "word_count": 4179
+    },
+    "60": {
+      "path": "projects\\novel_1769435984\\chapter_60.txt",
+      "word_count": 4270
+    },
+    "8": {
+      "path": "projects\\novel_1769435984\\chapter_8.txt",
+      "word_count": 4387
+    },
+    "13": {
+      "path": "projects\\novel_1769435984\\chapter_13.txt",
+      "word_count": 3666
+    },
+    "15": {
+      "path": "projects\\novel_1769435984\\chapter_15.txt",
+      "word_count": 5305
+    },
+    "58": {
+      "path": "projects\\novel_1769435984\\chapter_58.txt",
+      "word_count": 4675
+    }
+  },
+  "outline": "projects\\novel_1769435984\\outline.md",
+  "idea": "```json\n[\n  {\n    \"core_hook\": \"拥有“雪王系统”的店长想要在丧尸狂潮中把蜜雪冰城开遍全球，趁着末日货币崩塌现在是垄断良机，如果失败就会被系统抹杀并沦为丧尸口粮。\",\n    \"title\": \"末日：我的蜜雪冰城能加属性\",\n    \"character_setting\": {\n      \"personality\": \"死要钱、腹黑、有着迷之自信的经营狂魔\",\n      \"cheat\": \"【雪王连锁系统】：冰箱里的饮品具有特殊BUFF（柠檬水解毒、冰淇淋回血、圣代加力量），卖得越多，安全区（店铺）范围越大。\"\n    },\n    \"outline\": \"末日爆发，全球沦陷，主角林凡因为贪便宜屯了一冰箱即将过期的蜜雪冰城原料，意外觉醒系统。当别人在丧尸堆里抢发霉面包时，林凡在安全区里喝着冰鲜柠檬水。他发现自家的饮品能清除丧尸病毒，还能增强异能。于是，一个名为“雪王避难所”的势力崛起。各路异能大佬为了喝上一杯“满杯百香果”甘愿给他当保镖。林凡的目标不仅是活着，而是让雪王的魔性主题曲响彻废土的每一个角落。\"\n  },\n  {\n    \"core_hook\": \"重生的冰系异能废柴想要利用前世记忆守护那一冰箱蜜雪冰城，因为这不仅是唯一的快乐源泉更是他进化的关键燃料，如果失去它们他将重蹈前世被冻死的覆辙。\",\n    \"title\": \"极寒天灾：我靠4块钱柠檬水苟成神\",\n    \"character_setting\": {\n      \"personality\": \"苟道中人、谨慎、仓鼠症患者，外表高冷内心吐槽役\",\n      \"cheat\": \"【绝对零度空间】：时间静止的随身冰箱，且只有摄入高糖分饮品才能发动S级冰系异能。\"\n    },\n    \"outline\": \"上一世，全球进入冰河时代，主角因为觉醒了最废的“制冷”异能被冻死。重生回末日前一小时，他疯狂扫荡蜜雪冰城，塞满了自己的异能空间。末日降临，气温骤降至零下百度。在这个热量即生命的时代，主角发现他的异能变异了：喝一杯柠檬水，释放“绝对冻结”；吃一支摩天脆脆，开启“冰霜护甲”。当幸存者为了一口热水自相残杀时，主角裹着棉被，手里拿着冰淇淋，叹息道：“这该死的甜美，太凉了。”\"\n  },\n  {\n    \"core_hook\": \"被误认为是隐世高人的死宅想要维持这个美丽的误会，因为只有这样才能保住冰箱里仅剩的蜜雪冰城不被抢走，如果暴露实力就会被外面的变异兽撕碎。\",\n    \"title\": \"末日：大家以为我是绝世高人，其实我只剩柠檬水了\",\n    \"character_setting\": {\n      \"personality\": \"表面云淡风轻实则慌得一批、影帝级演技、运气S+\",\n      \"cheat\": \"【概念级具现】：除了冰箱里的蜜雪冰城是真的，其他吓唬人的特效全是假的，但敌人会因为脑补过度而自我毁灭。\"\n    },\n    \"outline\": \"末日废土，人类异能觉醒。主角陈默躲在出租屋，守着最后的一冰箱蜜雪冰城。某日，一位S级女武神重伤倒在他门口，主角递给她一杯冰水（其实是柠檬水）压压惊。女武神喝下后竟旧伤痊愈（其实是自愈力），误以为这是传说中的“生命灵液”。消息传出，各大势力纷纷来访，看着陈默随手拿出的“神药”（摇摇奶昔），纷纷跪地膜拜。陈默只能硬着头皮装下去：“这只是一杯普通的圣代，你们为何如此激动？”\"\n  },\n  {\n    \"core_hook\": \"穿越成“雪王”玩偶的大学生想要在这个克苏鲁风的末日里找回人类身体，因为只有收集足够的恐惧值才能变回人，如果做不到就要永远在这个玩偶皮套里发烂发臭。\",\n    \"title\": \"变成了雪王，我在诡异末日里卖奶茶\",\n    \"character_setting\": {\n      \"personality\": \"逗比、乐天派、san值极高，在这个恐怖世界显得格格不入\",\n      \"cheat\": \"【魔性BGM领域】：只要唱“你爱我我爱你”，周围的怪物就会被迫跟着跳舞，无法攻击。\"\n    },\n    \"outline\": \"末日降临，不可名状的怪物横行。主角一觉醒来发现自己变成了蜜雪冰城门口的那个充气“雪王”玩偶，而且还绑定了一个冰箱作为移动补给站。在这个充满绝望的世界，一个圆滚滚、白胖胖的身影举着权杖（冰淇淋勺）出现了。面对恐怖的触手怪，主角按下播放键：“你爱我，我爱你，蜜雪冰城甜蜜蜜~” 怪物们san值狂掉，被迫开始尬舞。主角一边卖奶茶收割幸存者的震惊值，一边暴揍诡异，成为末日里最不可名状的“白色恐怖”。\"\n  },\n  {\n    \"core_hook\": \"身患绝症的富二代想要在丧尸世界里用完所有积蓄，因为系统告诉他只要花光钱就能通过“蜜雪冰城兑换机”买命，如果钱没花完人就死了才是最大的悲哀。\",\n    \"title\": \"神豪：末日物价贬值亿万倍，我只买蜜雪冰城\",\n    \"character_setting\": {\n      \"personality\": \"挥金如土、看似败家实则大智若愚、凡尔赛大师\",\n      \"cheat\": \"【神豪逆转系统】：末日里钱是废纸？不，主角的钱能按1:1亿的比例在系统商城购买物资，但必须通过那台只卖蜜雪冰城的冰箱作为中转。\"\n    },\n    \"outline\": \"末日来临，金钱沦为废纸。身患绝症的主角却觉醒系统，他的银行卡余额可以在那台诡异的冰箱里购买万物，前提是——先买一杯蜜雪冰城作为“手续费”。于是，画风突变。别人为了半块饼干出卖灵魂，主角：“来，这杯蓝莓果粒茶给你，把这栋楼给我买下来！”别人用黄金换大米，主角：“这杯圣代请你吃，你去把那个尸王给我干掉。”主角带着一冰箱的“入场券”，用钞能力硬生生把末日玩成了经营游戏，只为治好绝症活下去。\"\n  }\n]\n```",
+  "cover_path": "",
+  "cover": "projects\\novel_1769435984\\cover.png"
+}

@@ -1,0 +1,293 @@
+{
+  "id": "novel_1769475411",
+  "topic": "都市重生",
+  "created_at": "2026-01-27T08:56:51.995061",
+  "total_chapters": 70,
+  "status": "已完成",
+  "chapters": {
+    "1": {
+      "path": "projects\\novel_1769475411\\chapter_1.txt",
+      "word_count": 3675
+    },
+    "2": {
+      "path": "projects\\novel_1769475411\\chapter_2.txt",
+      "word_count": 4355
+    },
+    "3": {
+      "path": "projects\\novel_1769475411\\chapter_3.txt",
+      "word_count": 4264
+    },
+    "4": {
+      "path": "projects\\novel_1769475411\\chapter_4.txt",
+      "word_count": 4279
+    },
+    "5": {
+      "path": "projects\\novel_1769475411\\chapter_5.txt",
+      "word_count": 4560
+    },
+    "6": {
+      "path": "projects\\novel_1769475411\\chapter_6.txt",
+      "word_count": 5202
+    },
+    "7": {
+      "path": "projects\\novel_1769475411\\chapter_7.txt",
+      "word_count": 4378
+    },
+    "8": {
+      "path": "projects\\novel_1769475411\\chapter_8.txt",
+      "word_count": 3989
+    },
+    "9": {
+      "path": "projects\\novel_1769475411\\chapter_9.txt",
+      "word_count": 4335
+    },
+    "10": {
+      "path": "projects\\novel_1769475411\\chapter_10.txt",
+      "word_count": 4266
+    },
+    "11": {
+      "path": "projects\\novel_1769475411\\chapter_11.txt",
+      "word_count": 4516
+    },
+    "12": {
+      "path": "projects\\novel_1769475411\\chapter_12.txt",
+      "word_count": 3391
+    },
+    "13": {
+      "path": "projects\\novel_1769475411\\chapter_13.txt",
+      "word_count": 4186
+    },
+    "14": {
+      "path": "projects\\novel_1769475411\\chapter_14.txt",
+      "word_count": 4491
+    },
+    "15": {
+      "path": "projects\\novel_1769475411\\chapter_15.txt",
+      "word_count": 3101
+    },
+    "16": {
+      "path": "projects\\novel_1769475411\\chapter_16.txt",
+      "word_count": 3888
+    },
+    "17": {
+      "path": "projects\\novel_1769475411\\chapter_17.txt",
+      "word_count": 3346
+    },
+    "18": {
+      "path": "projects\\novel_1769475411\\chapter_18.txt",
+      "word_count": 4342
+    },
+    "19": {
+      "path": "projects\\novel_1769475411\\chapter_19.txt",
+      "word_count": 5424
+    },
+    "20": {
+      "path": "projects\\novel_1769475411\\chapter_20.txt",
+      "word_count": 4865
+    },
+    "21": {
+      "path": "projects\\novel_1769475411\\chapter_21.txt",
+      "word_count": 4495
+    },
+    "22": {
+      "path": "projects\\novel_1769475411\\chapter_22.txt",
+      "word_count": 4290
+    },
+    "23": {
+      "path": "projects\\novel_1769475411\\chapter_23.txt",
+      "word_count": 4274
+    },
+    "24": {
+      "path": "projects\\novel_1769475411\\chapter_24.txt",
+      "word_count": 3642
+    },
+    "25": {
+      "path": "projects\\novel_1769475411\\chapter_25.txt",
+      "word_count": 4048
+    },
+    "26": {
+      "path": "projects\\novel_1769475411\\chapter_26.txt",
+      "word_count": 3336
+    },
+    "27": {
+      "path": "projects\\novel_1769475411\\chapter_27.txt",
+      "word_count": 3712
+    },
+    "28": {
+      "path": "projects\\novel_1769475411\\chapter_28.txt",
+      "word_count": 3815
+    },
+    "29": {
+      "path": "projects\\novel_1769475411\\chapter_29.txt",
+      "word_count": 4207
+    },
+    "30": {
+      "path": "projects\\novel_1769475411\\chapter_30.txt",
+      "word_count": 4527
+    },
+    "31": {
+      "path": "projects\\novel_1769475411\\chapter_31.txt",
+      "word_count": 5808
+    },
+    "32": {
+      "path": "projects\\novel_1769475411\\chapter_32.txt",
+      "word_count": 4553
+    },
+    "33": {
+      "path": "projects\\novel_1769475411\\chapter_33.txt",
+      "word_count": 3675
+    },
+    "34": {
+      "path": "projects\\novel_1769475411\\chapter_34.txt",
+      "word_count": 3101
+    },
+    "35": {
+      "path": "projects\\novel_1769475411\\chapter_35.txt",
+      "word_count": 4030
+    },
+    "36": {
+      "path": "projects\\novel_1769475411\\chapter_36.txt",
+      "word_count": 4242
+    },
+    "37": {
+      "path": "projects\\novel_1769475411\\chapter_37.txt",
+      "word_count": 3262
+    },
+    "38": {
+      "path": "projects\\novel_1769475411\\chapter_38.txt",
+      "word_count": 3880
+    },
+    "39": {
+      "path": "projects\\novel_1769475411\\chapter_39.txt",
+      "word_count": 4072
+    },
+    "40": {
+      "path": "projects\\novel_1769475411\\chapter_40.txt",
+      "word_count": 3562
+    },
+    "41": {
+      "path": "projects\\novel_1769475411\\chapter_41.txt",
+      "word_count": 4232
+    },
+    "42": {
+      "path": "projects\\novel_1769475411\\chapter_42.txt",
+      "word_count": 4588
+    },
+    "43": {
+      "path": "projects\\novel_1769475411\\chapter_43.txt",
+      "word_count": 3539
+    },
+    "44": {
+      "path": "projects\\novel_1769475411\\chapter_44.txt",
+      "word_count": 5187
+    },
+    "45": {
+      "path": "projects\\novel_1769475411\\chapter_45.txt",
+      "word_count": 4427
+    },
+    "46": {
+      "path": "projects\\novel_1769475411\\chapter_46.txt",
+      "word_count": 4406
+    },
+    "47": {
+      "path": "projects\\novel_1769475411\\chapter_47.txt",
+      "word_count": 4097
+    },
+    "48": {
+      "path": "projects\\novel_1769475411\\chapter_48.txt",
+      "word_count": 4424
+    },
+    "49": {
+      "path": "projects\\novel_1769475411\\chapter_49.txt",
+      "word_count": 4982
+    },
+    "50": {
+      "path": "projects\\novel_1769475411\\chapter_50.txt",
+      "word_count": 3958
+    },
+    "51": {
+      "path": "projects\\novel_1769475411\\chapter_51.txt",
+      "word_count": 3423
+    },
+    "52": {
+      "path": "projects\\novel_1769475411\\chapter_52.txt",
+      "word_count": 5035
+    },
+    "53": {
+      "path": "projects\\novel_1769475411\\chapter_53.txt",
+      "word_count": 4425
+    },
+    "54": {
+      "path": "projects\\novel_1769475411\\chapter_54.txt",
+      "word_count": 4262
+    },
+    "55": {
+      "path": "projects\\novel_1769475411\\chapter_55.txt",
+      "word_count": 3666
+    },
+    "56": {
+      "path": "projects\\novel_1769475411\\chapter_56.txt",
+      "word_count": 3320
+    },
+    "57": {
+      "path": "projects\\novel_1769475411\\chapter_57.txt",
+      "word_count": 3174
+    },
+    "58": {
+      "path": "projects\\novel_1769475411\\chapter_58.txt",
+      "word_count": 4537
+    },
+    "59": {
+      "path": "projects\\novel_1769475411\\chapter_59.txt",
+      "word_count": 4554
+    },
+    "60": {
+      "path": "projects\\novel_1769475411\\chapter_60.txt",
+      "word_count": 3835
+    },
+    "61": {
+      "path": "projects\\novel_1769475411\\chapter_61.txt",
+      "word_count": 3962
+    },
+    "62": {
+      "path": "projects\\novel_1769475411\\chapter_62.txt",
+      "word_count": 3790
+    },
+    "63": {
+      "path": "projects\\novel_1769475411\\chapter_63.txt",
+      "word_count": 4902
+    },
+    "64": {
+      "path": "projects\\novel_1769475411\\chapter_64.txt",
+      "word_count": 4431
+    },
+    "65": {
+      "path": "projects\\novel_1769475411\\chapter_65.txt",
+      "word_count": 3522
+    },
+    "66": {
+      "path": "projects\\novel_1769475411\\chapter_66.txt",
+      "word_count": 4624
+    },
+    "67": {
+      "path": "projects\\novel_1769475411\\chapter_67.txt",
+      "word_count": 5107
+    },
+    "68": {
+      "path": "projects\\novel_1769475411\\chapter_68.txt",
+      "word_count": 3675
+    },
+    "69": {
+      "path": "projects\\novel_1769475411\\chapter_69.txt",
+      "word_count": 4361
+    },
+    "70": {
+      "path": "projects\\novel_1769475411\\chapter_70.txt",
+      "word_count": 3749
+    }
+  },
+  "outline": "projects\\novel_1769475411\\outline.md",
+  "idea": "```json\n[\n  {\n    \"id\": 1,\n    \"title\": \"《重生1990：从卖掉前世的发明开始》\",\n    \"core_logline\": \"身患绝症的芯片教父想要在1990年利用未来的专利布局全球，必须在30天内赚到第一桶金截胡外资，否则国家科技将被封锁五十年。\",\n    \"protagonist_setting\": {\n      \"personality\": \"杀伐果断、爱国但不迂腐、高智商理性流\",\n      \"cheat\": \"【科技树图书馆系统】：脑海中存有未来50年的所有核心技术图纸，但提取图纸需要消耗巨额资金转化为‘科研点数’。\"\n    },\n    \"outline\": \"主角重生回90年代大厂辞退现场。面对即将到来的外资收购案，他没有选择按部就班，而是反手将几个后世看似无用的小专利高价卖给外资，利用‘敌人的钱’造‘自己的子弹’。主线讲述他如何从倒卖电子元件起家，建立商业帝国，提前二十年手搓光刻机，让鹰酱无路可走。爽点在于‘降维打击’和‘疯狂打脸崇洋媚外者’。\"\n  },\n  {\n    \"id\": 2,\n    \"title\": \"《全网黑？我反手就是一个文娱帝国》\",\n    \"core_logline\": \"被全网封杀的过气顶流想要在平行世界靠‘阴间作品’翻盘，必须在对赌协议到期前赚够十个亿，否则就要被抓回去继承千亿家产。\",\n    \"protagonist_setting\": {\n      \"personality\": \"凡尔赛大师、咸鱼心态、被迫营业\",\n      \"cheat\": \"【负面情绪收集系统】：别人夸他没用，只有全网黑、观众被刀哭、同行嫉妒，才能获得积分兑换地球经典作品。\"\n    },\n    \"outline\": \"主角穿越成平行世界的过气鲜肉，背负巨额违约金。为了还债（实则是为了不回去继承家业受管束），他开始搬运《仙剑1》（写死女主）、《忠犬八公》（哭瞎观众）等致郁神作。本想赚点快钱就跑，结果越‘刀’观众越火，粉丝一边寄刀片一边求更新。这是一个主角想摆烂，却被迫成为娱乐教父的反差爽文。\"\n  },\n  {\n    \"id\": 3,\n    \"title\": \"《神明降临前，我投资了落魄魔女》\",\n    \"core_logline\": \"满级重生者想要在灵气复苏前的一周内垄断全球SS级强者，如果不能无论如何签下那个正在捡垃圾的少女，人类将在末日第一天灭绝。\",\n    \"protagonist_setting\": {\n      \"personality\": \"极度利己主义（前期）、护短、养成系狂魔\",\n      \"cheat\": \"【全知之眼】：能看到所有人的潜力值、未来成就以及即将发生的机缘。\"\n    },\n    \"outline\": \"都市异能+重生。距离全球数据化、怪物降临还有7天。主角重生归来，变卖所有家产，不是为了囤物资，而是去‘囤人’。他找到未来威震天下的‘红莲女帝’（现在是由于欠债被追杀的太妹）、‘圣域奶妈’（现在是备受欺凌的实习护士）。主线是主角利用先知优势截胡所有神级机缘，并建立最强公会，当末日降临时，全世界都在哀嚎，只有他的团队在刷怪升级如喝水。\"\n  },\n  {\n    \"id\": 4,\n    \"title\": \"《看得到回报率的我，不想当首富》\",\n    \"core_logline\": \"处于人生低谷的金融分析师想要在2008年次贷危机中利用异能逆天改命，但他必须在每次投资中将所有身家梭哈，只要输一次就会脑死亡。\",\n    \"protagonist_setting\": {\n      \"personality\": \"疯狂赌徒心态、高压下极其冷静、表面斯文败类\",\n      \"cheat\": \"【绝对回报率视界】：能看到任何投资行为（股票、古董、甚至搭讪路人）在未来24小时内的具体回报率数字。\"\n    },\n    \"outline\": \"因为系统设定的‘梭哈机制’，主角被迫走在钢丝上。从股市的一夜暴富，到鉴宝市场的捡漏，再到投资即将爆火的独角兽公司。每一次操作都是All-in，带来极致的心跳感。爽点在于每一次看似自杀式的投入，最后都获得了百倍千倍的回报，让嘲笑他的华尔街精英脸肿。随着财富积累，他发现这个异能甚至能看到‘投资某个国家’的回报率，格局瞬间打开。\"\n  },\n  {\n    \"id\": 5,\n    \"title\": \"《直播算命：大哥，你这日子越来越有判头了》\",\n    \"core_logline\": \"获得天师传承的道士想要在现代都市重振道门香火，必须通过直播抓出100个罪犯积累功德，否则就会被五雷轰顶灰飞烟灭。\",\n    \"protagonist_setting\": {\n      \"personality\": \"一本正经的搞笑、毒舌、嫉恶如仇\",\n      \"cheat\": \"【天机神算系统】：直播连线时，能看到对方的过去未来以及‘罪恶值’。\"\n    },\n    \"outline\": \"都市修仙+直播流。主角重生为一个小道观的观主，为了活命开启直播。别的网红直播带货，他直播‘送人进去’。连线美女网红：‘缘友，你榜一大哥是逃犯，快报警。’连线鉴宝专家：‘这东西是地里刚出来的，你也刚出来吧？’。每一场直播都是大型普法现场，警方关注列表里唯一的‘编外人员’。爽点在于揭露社会阴暗面和网友的震惊反应，节奏极快，笑点密集。\"\n  }\n]\n```",
+  "cover_path": "",
+  "cover": "projects\\novel_1769475411\\cover.png"
+}
